@@ -24,7 +24,7 @@ jobs:
     timeout-minutes: 10
     steps:
       # Pinned to a commit, not a branch: this step receives the API key and the Slack webhook.
-      - uses: rronss/ci-triage-agent@85d001ed8706cd8a3eb42624c64aa7238efc4189
+      - uses: rronss/ci-triage-agent@310a409cfa75f7d4902f4ae33f863059d65d190f
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
